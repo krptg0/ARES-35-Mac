@@ -1,0 +1,1 @@
+@{ CompatiblePSEditions=@('Core','Desktop'); RootModule='CimCmdlets.psm1'; ModuleVersion='7.0.0.0'; GUID='5b0f1f0e-3c55-4c0c-9d0e-a35a35a35a35'; FunctionsToExport=@('Get-CimInstance'); CmdletsToExport=@(); AliasesToExport=@() }
